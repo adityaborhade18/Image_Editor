@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Editor Task</title>
+
+ 
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css"/>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="main-container">
+    <div class="container">
+      <div class="image-wrapper">
+        <div class="swiper-container">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img src="/images/image3 (1).jpg" alt="Image 1" />
+            </div>
+            <div class="swiper-slide">
+              <img src="/images/image2.jpg" alt="Image 2" />
+            </div>
+            <div class="swiper-slide">
+              <img src="/images/image3 (1).jpg" alt="Image 3" />
+            </div>
+          </div>
+
+         
+     
+        </div>
+           
+      </div>
+        <div class="swiper-button-prev custom-prev">&#10094;</div>
+          <div class="swiper-button-next custom-next">&#10095;</div>
+
+      <div class="editor">
+        <button onclick="addText()">Add Text</button>
+        <select id="font-family" onchange="updateFont(this.value)">
+          <option value="Arial">Arial</option>
+          <option value="Courier New">Courier</option>
+          <option value="Georgia">Georgia</option>
+        </select>
+        <input type="number" id="font-size" value="24" min="10" max="100" onchange="updateFontSize(this.value)" />
+        <input type="color" id="font-color" onchange="updateColor(this.value)" />
+        <button onclick="deleteText()">Delete Text</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
